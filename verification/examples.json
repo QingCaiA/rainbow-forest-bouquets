@@ -1,0 +1,194 @@
+{
+  "one": {
+    "n": 8,
+    "edges": 10,
+    "quiet": null,
+    "test": [
+      0,
+      5
+    ],
+    "screen": [
+      0,
+      5
+    ],
+    "family": {
+      "base": [
+        0,
+        5
+      ],
+      "cycles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "additions": []
+    },
+    "verdict": "triangle order"
+  },
+  "two": {
+    "n": 16,
+    "edges": 20,
+    "quiet": null,
+    "test": null,
+    "screen": [
+      0,
+      5,
+      8,
+      13
+    ],
+    "family": {
+      "base": [
+        0,
+        5,
+        8,
+        13
+      ],
+      "cycles": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        [
+          8,
+          11,
+          12
+        ],
+        [
+          13,
+          14,
+          15
+        ]
+      ],
+      "additions": []
+    },
+    "verdict": "upper bound 131 S for large k"
+  },
+  "three-triangle chain": {
+    "n": 7,
+    "edges": 9,
+    "quiet": null,
+    "test": null,
+    "screen": null,
+    "family": null,
+    "verdict": "upper bound 131 S for large k"
+  },
+  "forest, petals and trees": {
+    "n": 18,
+    "edges": 21,
+    "quiet": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "test": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "screen": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "family": {
+      "base": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "cycles": [
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          1,
+          9,
+          10
+        ],
+        [
+          2,
+          11,
+          12
+        ],
+        [
+          4,
+          13,
+          14,
+          15
+        ]
+      ],
+      "additions": [
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    "verdict": "triangle order"
+  },
+  "three-page book": {
+    "n": 5,
+    "edges": 7,
+    "quiet": [
+      0
+    ],
+    "test": [
+      0
+    ],
+    "screen": [
+      0
+    ],
+    "family": null,
+    "verdict": "outside certified positive range"
+  }
+}

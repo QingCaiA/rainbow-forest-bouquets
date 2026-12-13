@@ -1,0 +1,2 @@
+PASS 1100 labelled graphs, budgets 0, 1 and unrestricted
+PASS five example checks

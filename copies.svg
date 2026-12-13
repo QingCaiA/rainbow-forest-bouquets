@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 322" role="img" aria-labelledby="title desc">
+  <title id="title">The same internal edge is needed in every component</title>
+  <desc id="desc">An eight-vertex graph consists of triangles 012, 034 and 567 with edge 05. Each open packing meeting every cycle must include both endpoints of edge 05. Two copies force two separate edges.</desc>
+  <defs>
+    <g id="eight" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M88 83 15 61 51 9ZM88 83 15 105 51 157ZM200 83 265 43 265 123Z" fill="#e0ecec" stroke="#275259" stroke-width="3"/>
+      <path d="M88 83H200" fill="none" stroke="#b44224" stroke-width="6"/>
+      <g fill="white" stroke="#275259" stroke-width="2">
+        <circle cx="15" cy="61" r="12"/><circle cx="51" cy="9" r="12"/>
+        <circle cx="15" cy="105" r="12"/><circle cx="51" cy="157" r="12"/>
+        <circle cx="265" cy="43" r="12"/><circle cx="265" cy="123" r="12"/>
+      </g>
+      <g fill="#b44224"><circle cx="88" cy="83" r="15"/><circle cx="200" cy="83" r="15"/></g>
+      <g font-family="Arial, sans-serif" font-weight="bold" font-size="15" fill="#143c42" text-anchor="middle">
+        <text x="15" y="66">1</text><text x="51" y="14">2</text><text x="15" y="110">3</text><text x="51" y="162">4</text>
+        <text x="265" y="48">6</text><text x="265" y="128">7</text><text x="88" y="88" fill="white">0</text><text x="200" y="88" fill="white">5</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="1040" height="322" rx="18" fill="#f6f8f6"/>
+  <path d="M355 22V300" stroke="#bfd2d0" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#183d42">
+    <g font-size="21" font-weight="bold"><text x="178" y="40">One component</text><text x="699" y="40">Two disjoint components</text></g>
+    <use xlink:href="#eight" x="38" y="72"/><use xlink:href="#eight" x="398" y="72"/><use xlink:href="#eight" x="723" y="72"/>
+    <g font-size="18"><text x="178" y="286">One forced edge fits</text><text x="699" y="286">Two forced edges exceed the shared limit</text></g>
+  </g>
+</svg>
